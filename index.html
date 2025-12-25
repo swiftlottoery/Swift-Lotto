@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Lottery | Virtual Live Game</title>
+    <style>
+        :root { --gold: #D4AF37; --green: #228B22; --dark: #0a0a0a; }
+        body { background: var(--dark); color: white; font-family: 'Trebuchet MS', sans-serif; margin: 0; padding: 10px; }
+        .container { max-width: 480px; margin: auto; border: 1px solid #333; border-radius: 20px; overflow: hidden; }
+        .header { text-align: center; padding: 20px; background: linear-gradient(to bottom, #1a1a1a, #000); border-bottom: 3px solid var(--gold); }
+        .logo { font-size: 32px; font-weight: bold; color: var(--gold); text-shadow: 2px 2px #000; cursor: pointer; }
+        .balance { font-size: 26px; color: var(--green); margin: 10px 0; letter-spacing: 1px; }
+        .game-card { background: #161616; padding: 15px; margin: 10px; border-radius: 12px; position: relative; border: 1px solid #333; }
+        .timer { float: right; color: #ff3e3e; font-weight: bold; font-family: monospace; }
+        .ball-row { display: flex; justify-content: center; gap: 8px; margin-top: 10px; min-height: 40px; }
+        .ball
